@@ -1,0 +1,16 @@
+PODS:
+  - AgentSwift (0.1.0)
+
+DEPENDENCIES:
+  - AgentSwift (from `../`)
+
+EXTERNAL SOURCES:
+  AgentSwift:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  AgentSwift: ac692013cb1c1570c4176cbba558be2401fe6f56
+
+PODFILE CHECKSUM: 4682c80d9c17a7cf53be47f1a5ed0224e84663bb
+
+COCOAPODS: 1.16.2

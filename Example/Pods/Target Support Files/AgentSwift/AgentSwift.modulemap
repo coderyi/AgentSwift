@@ -1,0 +1,6 @@
+framework module AgentSwift {
+  umbrella header "AgentSwift-umbrella.h"
+
+  export *
+  module * { export * }
+}

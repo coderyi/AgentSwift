@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '15.0'
+
+target 'AgentSwift_Example' do
+  pod 'AgentSwift', :path => '../'
+
+  target 'AgentSwift_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end
